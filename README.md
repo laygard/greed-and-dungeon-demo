@@ -10,7 +10,7 @@
 | **Windows** (64 Bit) | [**ZIP**](https://github.com/laygard/greed-and-dungeon-demo/raw/main/GreedAndDungeon_Windows_Demo.zip) | 38 MB |
 | **Linux** (x86_64) | [**AppImage**](https://github.com/laygard/greed-and-dungeon-demo/raw/main/GreedAndDungeon_Linux_Demo.AppImage) · [tar.gz](https://github.com/laygard/greed-and-dungeon-demo/raw/main/GreedAndDungeon_Linux_Demo.tar.gz) | 29 / 31 MB |
 
-<p align="center">Version 0.70 · Deutsch &amp; English</p>
+<p align="center">Version 0.71 · Deutsch &amp; English</p>
 
 ![Kampf](images/kampf.jpg)
 
@@ -64,10 +64,10 @@ A pixel art dungeon incremental: you owe the demon Vorrax 66,666 gold. So you le
 
 SHA-256:
 ```
-31a8753c603d721ce599187cc9fe7e166d183d81c3f5925c1f19d02a4aabef45  GreedAndDungeon_Android_Demo.apk
-4cde64658f59c33a10d420f96201289169a614688528a79edecdd6738a169b94  GreedAndDungeon_Windows_Demo.zip
-8bb030b86f2868093c18a0b991132c3a6435dfe765bdb359315bd3e665b578b1  GreedAndDungeon_Linux_Demo.AppImage
-e5355a6bc4628199f5e15648a1426419fcfcf8ba7c2457d1956a1e5a4b0a6fa9  GreedAndDungeon_Linux_Demo.tar.gz
+1c01050674961f2e7315593400c62b20565e32c3e8da93d5cfd240f547c851d2  GreedAndDungeon_Android_Demo.apk
+09517e7e8f05070d9b58d379182d5dba00b13c3530dd57b591ea078baf2ff51d  GreedAndDungeon_Windows_Demo.zip
+ed0a8216669d84a0b32ab7e68988ad405506270d2afe5eb0bef487d1ae103376  GreedAndDungeon_Linux_Demo.AppImage
+9fe8e00b049e5f08268f493da0c18fe002cb86e37699a224bd6a2b69b1eb9c70  GreedAndDungeon_Linux_Demo.tar.gz
 ```
 
 © Alle Rechte vorbehalten / All rights reserved.
